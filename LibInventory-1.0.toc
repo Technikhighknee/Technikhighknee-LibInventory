@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: LibInventory-1.0
+## Version: 1.0
+## Dependencies: Ace3
+
+Inventory.lua
