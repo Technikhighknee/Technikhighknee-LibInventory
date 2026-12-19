@@ -1,0 +1,4 @@
+package-as: Technikhighknee-LibInventory
+
+required-dependencies:
+    - ace3
