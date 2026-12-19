@@ -1,5 +1,5 @@
 ## Interface: 16001
-## Title: LibInventory-1.0
+## Title: Technikhighknee-LibInventory
 ## Version: 1.0
 ## Dependencies: Ace3
 

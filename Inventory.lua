@@ -1,4 +1,4 @@
-local Lib = LibStub:NewLibrary("LibInventory-1.0", 1)
+local Lib = LibStub:NewLibrary("Technikhighknee-LibInventory", 1)
 if not Lib then return end
 
 LibStub("AceEvent-3.0"):Embed(Lib);
