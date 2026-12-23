@@ -3,4 +3,4 @@
 ## Version: 1.0
 ## Dependencies: Ace3
 
-Inventory.lua
+LibInventory.xml
